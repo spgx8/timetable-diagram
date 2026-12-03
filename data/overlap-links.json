@@ -1,0 +1,509 @@
+{
+ "version": 1,
+ "generatedAt": "2026-11-27",
+ "note": "運行系統上の二重区間（同一線路のみ）。路線ごとに、重なる区間の始点駅・終点駅と相手路線を列挙する。出典は overlap-sections.md の同一線路分類31件と、石北本線の旭川補完に伴う2件。相手の表示名とラインカラーはアプリ側カタログの slug 引きを正とし、partnerName は参照用。",
+ "overlaps": {
+  "hakodate-tram-2": [
+   {
+    "fromStation": "湯の川",
+    "toStation": "十字街",
+    "partnerSlug": "hakodate-tram-5",
+    "partnerName": "函館市電5系統"
+   }
+  ],
+  "hakodate-tram-5": [
+   {
+    "fromStation": "湯の川",
+    "toStation": "十字街",
+    "partnerSlug": "hakodate-tram-2",
+    "partnerName": "函館市電2系統"
+   }
+  ],
+  "kumamoto-shiden-a": [
+   {
+    "fromStation": "辛島町",
+    "toStation": "健軍町",
+    "partnerSlug": "kumamoto-shiden-b",
+    "partnerName": "熊本市電B系統"
+   }
+  ],
+  "kumamoto-shiden-b": [
+   {
+    "fromStation": "辛島町",
+    "toStation": "健軍町",
+    "partnerSlug": "kumamoto-shiden-a",
+    "partnerName": "熊本市電A系統"
+   }
+  ],
+  "aomori-railway": [
+   {
+    "fromStation": "盛岡",
+    "toStation": "目時",
+    "partnerSlug": "igr",
+    "partnerName": "IGRいわて銀河鉄道線"
+   }
+  ],
+  "igr": [
+   {
+    "fromStation": "盛岡",
+    "toStation": "目時",
+    "partnerSlug": "aomori-railway",
+    "partnerName": "青い森鉄道線"
+   }
+  ],
+  "yosan-iyoshi": [
+   {
+    "fromStation": "伊予大洲",
+    "toStation": "宇和島",
+    "partnerSlug": "yosan-uchiko",
+    "partnerName": "予讃線（内子経由）"
+   },
+   {
+    "fromStation": "松山",
+    "toStation": "向井原",
+    "partnerSlug": "yosan-uchiko",
+    "partnerName": "予讃線（内子経由）"
+   }
+  ],
+  "yosan-uchiko": [
+   {
+    "fromStation": "伊予大洲",
+    "toStation": "宇和島",
+    "partnerSlug": "yosan-iyoshi",
+    "partnerName": "予讃線（伊予市経由）"
+   },
+   {
+    "fromStation": "松山",
+    "toStation": "向井原",
+    "partnerSlug": "yosan-iyoshi",
+    "partnerName": "予讃線（伊予市経由）"
+   },
+   {
+    "fromStation": "新谷",
+    "toStation": "内子",
+    "partnerSlug": "uchiko",
+    "partnerName": "内子線"
+   }
+  ],
+  "fukuhoku-yutaka": [
+   {
+    "fromStation": "桂川",
+    "toStation": "吉塚",
+    "partnerSlug": "sasaguri",
+    "partnerName": "篠栗線（桂川〜吉塚）"
+   },
+   {
+    "fromStation": "吉塚",
+    "toStation": "博多",
+    "partnerSlug": "kagoshima",
+    "partnerName": "鹿児島本線（門司港〜八代）"
+   }
+  ],
+  "sasaguri": [
+   {
+    "fromStation": "桂川",
+    "toStation": "吉塚",
+    "partnerSlug": "fukuhoku-yutaka",
+    "partnerName": "福北ゆたか線（折尾〜博多）"
+   }
+  ],
+  "hachiko": [
+   {
+    "fromStation": "八王子",
+    "toStation": "高麗川",
+    "partnerSlug": "hachiko-kawagoe",
+    "partnerName": "八高・川越線"
+   }
+  ],
+  "hachiko-kawagoe": [
+   {
+    "fromStation": "八王子",
+    "toStation": "高麗川",
+    "partnerSlug": "hachiko",
+    "partnerName": "八高線"
+   }
+  ],
+  "joban-north": [
+   {
+    "fromStation": "岩沼",
+    "toStation": "仙台",
+    "partnerSlug": "tohoku",
+    "partnerName": "東北本線"
+   }
+  ],
+  "tohoku": [
+   {
+    "fromStation": "岩沼",
+    "toStation": "仙台",
+    "partnerSlug": "joban-north",
+    "partnerName": "常磐線（北部）"
+   }
+  ],
+  "toyama-kanjo": [
+   {
+    "fromStation": "中町（西町北）",
+    "toStation": "富山駅",
+    "partnerSlug": "toyama-shinai",
+    "partnerName": "富山市内軌道線"
+   },
+   {
+    "fromStation": "富山駅",
+    "toStation": "丸の内",
+    "partnerSlug": "toyama-shinai",
+    "partnerName": "富山市内軌道線"
+   }
+  ],
+  "toyama-shinai": [
+   {
+    "fromStation": "中町（西町北）",
+    "toStation": "富山駅",
+    "partnerSlug": "toyama-kanjo",
+    "partnerName": "富山環状線"
+   },
+   {
+    "fromStation": "富山駅",
+    "toStation": "丸の内",
+    "partnerSlug": "toyama-kanjo",
+    "partnerName": "富山環状線"
+   }
+  ],
+  "narita": [
+   {
+    "fromStation": "千葉",
+    "toStation": "佐倉",
+    "partnerSlug": "sobu-main",
+    "partnerName": "総武本線"
+   },
+   {
+    "fromStation": "松岸",
+    "toStation": "銚子",
+    "partnerSlug": "sobu-main",
+    "partnerName": "総武本線"
+   }
+  ],
+  "sobu-main": [
+   {
+    "fromStation": "千葉",
+    "toStation": "佐倉",
+    "partnerSlug": "narita",
+    "partnerName": "成田線"
+   },
+   {
+    "fromStation": "松岸",
+    "toStation": "銚子",
+    "partnerSlug": "narita",
+    "partnerName": "成田線"
+   }
+  ],
+  "rikuu-west": [
+   {
+    "fromStation": "余目",
+    "toStation": "酒田",
+    "partnerSlug": "uetsu",
+    "partnerName": "羽越本線"
+   }
+  ],
+  "uetsu": [
+   {
+    "fromStation": "余目",
+    "toStation": "酒田",
+    "partnerSlug": "rikuu-west",
+    "partnerName": "陸羽西線"
+   }
+  ],
+  "shinano": [
+   {
+    "fromStation": "篠ノ井",
+    "toStation": "長野",
+    "partnerSlug": "shinonoi",
+    "partnerName": "篠ノ井線"
+   }
+  ],
+  "shinonoi": [
+   {
+    "fromStation": "篠ノ井",
+    "toStation": "長野",
+    "partnerSlug": "shinano",
+    "partnerName": "しなの鉄道線"
+   }
+  ],
+  "ako": [
+   {
+    "fromStation": "東岡山",
+    "toStation": "岡山",
+    "partnerSlug": "sanyo-east",
+    "partnerName": "山陽本線（姫路〜糸崎）"
+   }
+  ],
+  "sanyo-east": [
+   {
+    "fromStation": "東岡山",
+    "toStation": "岡山",
+    "partnerSlug": "ako",
+    "partnerName": "赤穂線"
+   }
+  ],
+  "uchiko": [
+   {
+    "fromStation": "新谷",
+    "toStation": "内子",
+    "partnerSlug": "yosan-uchiko",
+    "partnerName": "予讃線（内子経由）"
+   }
+  ],
+  "aizu": [
+   {
+    "fromStation": "会津若松",
+    "toStation": "西若松",
+    "partnerSlug": "tadami",
+    "partnerName": "只見線"
+   }
+  ],
+  "tadami": [
+   {
+    "fromStation": "会津若松",
+    "toStation": "西若松",
+    "partnerSlug": "aizu",
+    "partnerName": "会津鉄道会津線"
+   }
+  ],
+  "kabe": [
+   {
+    "fromStation": "広島",
+    "toStation": "横川",
+    "partnerSlug": "sanyo-middle",
+    "partnerName": "山陽本線（糸崎〜岩国）"
+   }
+  ],
+  "sanyo-middle": [
+   {
+    "fromStation": "広島",
+    "toStation": "横川",
+    "partnerSlug": "kabe",
+    "partnerName": "可部線"
+   }
+  ],
+  "nara": [
+   {
+    "fromStation": "木津",
+    "toStation": "奈良",
+    "partnerSlug": "yamatoji",
+    "partnerName": "大和路線"
+   }
+  ],
+  "yamatoji": [
+   {
+    "fromStation": "木津",
+    "toStation": "奈良",
+    "partnerSlug": "nara",
+    "partnerName": "奈良線"
+   },
+   {
+    "fromStation": "今宮",
+    "toStation": "天王寺",
+    "partnerSlug": "osaka-loop",
+    "partnerName": "大阪環状線"
+   }
+  ],
+  "osaka-loop": [
+   {
+    "fromStation": "今宮",
+    "toStation": "天王寺",
+    "partnerSlug": "yamatoji",
+    "partnerName": "大和路線"
+   }
+  ],
+  "sotobo": [
+   {
+    "fromStation": "千葉",
+    "toStation": "蘇我",
+    "partnerSlug": "uchibo",
+    "partnerName": "内房線"
+   }
+  ],
+  "uchibo": [
+   {
+    "fromStation": "千葉",
+    "toStation": "蘇我",
+    "partnerSlug": "sotobo",
+    "partnerName": "外房線"
+   }
+  ],
+  "dosan": [
+   {
+    "fromStation": "佃",
+    "toStation": "阿波池田",
+    "partnerSlug": "tokushima",
+    "partnerName": "徳島線"
+   }
+  ],
+  "tokushima": [
+   {
+    "fromStation": "佃",
+    "toStation": "阿波池田",
+    "partnerSlug": "dosan",
+    "partnerName": "土讃線"
+   },
+   {
+    "fromStation": "佐古",
+    "toStation": "徳島",
+    "partnerSlug": "kotoku",
+    "partnerName": "高徳線"
+   }
+  ],
+  "kagoshima": [
+   {
+    "fromStation": "吉塚",
+    "toStation": "博多",
+    "partnerSlug": "fukuhoku-yutaka",
+    "partnerName": "福北ゆたか線（折尾〜博多）"
+   },
+   {
+    "fromStation": "小倉",
+    "toStation": "西小倉",
+    "partnerSlug": "nippo",
+    "partnerName": "日豊本線（小倉〜鹿児島）"
+   }
+  ],
+  "hakodate-asahikawa": [
+   {
+    "fromStation": "桑園",
+    "toStation": "札幌",
+    "partnerSlug": "sassho",
+    "partnerName": "札沼線"
+   },
+   {
+    "fromStation": "旭川",
+    "toStation": "新旭川",
+    "partnerSlug": "sekihoku",
+    "partnerName": "石北本線"
+   }
+  ],
+  "sassho": [
+   {
+    "fromStation": "桑園",
+    "toStation": "札幌",
+    "partnerSlug": "hakodate-asahikawa",
+    "partnerName": "函館本線（小樽〜旭川）"
+   }
+  ],
+  "hapilines": [
+   {
+    "fromStation": "福井",
+    "toStation": "越前花堂",
+    "partnerSlug": "kuzuryu",
+    "partnerName": "越美北線（九頭竜線）"
+   }
+  ],
+  "kuzuryu": [
+   {
+    "fromStation": "福井",
+    "toStation": "越前花堂",
+    "partnerSlug": "hapilines",
+    "partnerName": "ハピラインふくい線"
+   }
+  ],
+  "joetsu-north": [
+   {
+    "fromStation": "宮内",
+    "toStation": "長岡",
+    "partnerSlug": "shinetsu-west",
+    "partnerName": "信越本線"
+   }
+  ],
+  "shinetsu-west": [
+   {
+    "fromStation": "宮内",
+    "toStation": "長岡",
+    "partnerSlug": "joetsu-north",
+    "partnerName": "上越線"
+   }
+  ],
+  "nippo": [
+   {
+    "fromStation": "小倉",
+    "toStation": "西小倉",
+    "partnerSlug": "kagoshima",
+    "partnerName": "鹿児島本線（門司港〜八代）"
+   }
+  ],
+  "kotoku": [
+   {
+    "fromStation": "佐古",
+    "toStation": "徳島",
+    "partnerSlug": "tokushima",
+    "partnerName": "徳島線"
+   }
+  ],
+  "onoda": [
+   {
+    "fromStation": "居能",
+    "toStation": "宇部新川",
+    "partnerSlug": "ube",
+    "partnerName": "宇部線"
+   }
+  ],
+  "ube": [
+   {
+    "fromStation": "居能",
+    "toStation": "宇部新川",
+    "partnerSlug": "onoda",
+    "partnerName": "小野田線"
+   }
+  ],
+  "ou": [
+   {
+    "fromStation": "羽後牛島",
+    "toStation": "秋田",
+    "partnerSlug": "uetsu-north",
+    "partnerName": "羽越本線"
+   }
+  ],
+  "uetsu-north": [
+   {
+    "fromStation": "羽後牛島",
+    "toStation": "秋田",
+    "partnerSlug": "ou",
+    "partnerName": "奥羽本線"
+   }
+  ],
+  "yokohama-blue": [
+   {
+    "fromStation": "センター南",
+    "toStation": "センター北",
+    "partnerSlug": "yokohama-green",
+    "partnerName": "横浜市営地下鉄グリーンライン"
+   }
+  ],
+  "yokohama-green": [
+   {
+    "fromStation": "センター南",
+    "toStation": "センター北",
+    "partnerSlug": "yokohama-blue",
+    "partnerName": "横浜市営地下鉄ブルーライン"
+   }
+  ],
+  "sekihoku": [
+   {
+    "fromStation": "旭川",
+    "toStation": "新旭川",
+    "partnerSlug": "soya",
+    "partnerName": "宗谷本線"
+   },
+   {
+    "fromStation": "旭川",
+    "toStation": "新旭川",
+    "partnerSlug": "hakodate-asahikawa",
+    "partnerName": "函館本線（小樽〜旭川）"
+   }
+  ],
+  "soya": [
+   {
+    "fromStation": "旭川",
+    "toStation": "新旭川",
+    "partnerSlug": "sekihoku",
+    "partnerName": "石北本線"
+   }
+  ]
+ }
+}
